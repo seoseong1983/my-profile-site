@@ -1,0 +1,29 @@
+# Claude Code
+.claude/
+
+# Temporary files
+tmpclaude-*-cwd
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Node modules (if using Node.js in the future)
+node_modules/
+npm-debug.log
+
+# Environment files
+.env
+.env.local
+
+# Build outputs
+dist/
+build/

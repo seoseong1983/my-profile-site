@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="서성혁 - AI기획자/AI팀장 포트폴리오">
+    <title>서성혁 - AI기획자/AI팀장 포트폴리오</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans KR', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
+
+    <!-- Navigation Header (Sticky) -->
+    <nav class="fixed top-0 w-full bg-white/95 dark:bg-slate-950/95 backdrop-blur-md z-50 border-b border-slate-200 dark:border-slate-800">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center max-w-7xl">
+            <a href="#hero" class="text-xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                서성혁
+            </a>
+
+            <!-- Desktop Navigation -->
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#tech-stack" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Theme Toggle Button -->
+            <button id="themeToggle" class="theme-toggle-btn" aria-label="다크 모드 전환">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon hidden">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center px-4 pt-20 fade-in-section">
+        <div class="text-center max-w-5xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Hi, I'm <span class="text-gradient">서성혁</span>
+            </h1>
+            <h2 class="text-2xl md:text-4xl text-slate-600 dark:text-slate-400 mb-8 h-20 md:h-24">
+                <span id="typingText" class="typing-text"></span>
+                <span class="typing-cursor">|</span>
+            </h2>
+            <p class="text-lg md:text-xl text-slate-500 dark:text-slate-400 max-w-2xl mx-auto mb-12 leading-relaxed">
+                AI와 함께 여행하고자 하는 히치하이커입니다.
+                <br />
+                새로운 기술을 탐험하며 의미 있는 프로젝트를 만들어갑니다.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#projects" class="cta-button">
+                    프로젝트 보기
+                </a>
+                <a href="#contact" class="cta-button-secondary">
+                    연락하기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-4 fade-in-section">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="section-title">About Me</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+                        저는 AI 기술의 가능성을 믿으며, 이를 실제 비즈니스 문제 해결에 적용하는 것을 좋아합니다.
+                        팀장으로서 혁신적인 솔루션을 기획하고 실행하는 역할을 하고 있습니다.
+                    </p>
+                    <p class="text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+                        최신 AI 트렌드를 학습하고, 팀과 함께 성장하는 것을 추구합니다.
+                        각 프로젝트에서는 단순히 기술을 적용하는 것을 넘어, 사용자 경험과 비즈니스 임팩트를
+                        동시에 고려하려 노력합니다.
+                    </p>
+                    <p class="text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+                        현재 이 포트폴리오는 저의 여정과 경험을 담은 공간입니다.
+                        항상 배우고 성장할 준비가 되어 있습니다.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="space-y-6">
+                        <div class="about-stat">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Years in Tech</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">AI Projects</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Team Members</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech-stack" class="py-24 px-4 bg-slate-50 dark:bg-slate-900 fade-in-section">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="section-title">Skills & Technologies</h2>
+
+            <!-- Tech Categories -->
+            <div class="space-y-12">
+                <!-- AI & ML -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-slate-800 dark:text-slate-200">AI & Machine Learning</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="tech-card">
+                            <div class="tech-icon">🤖</div>
+                            <h4 class="font-semibold">LLM</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">GPT, Claude, LLaMA</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon">🧠</div>
+                            <h4 class="font-semibold">NLP</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">자연어처리</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon">📊</div>
+                            <h4 class="font-semibold">Data Analysis</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">통계분석</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon">🔬</div>
+                            <h4 class="font-semibold">ML Pipeline</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">모델 구축</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-slate-800 dark:text-slate-200">Web Development</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="tech-card">
+                            <div class="tech-icon">⚛️</div>
+                            <h4 class="font-semibold">React</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">프론트엔드</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon">🐍</div>
+                            <h4 class="font-semibold">Python</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">백엔드</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon">🗄️</div>
+                            <h4 class="font-semibold">Databases</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">PostgreSQL, MongoDB</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon">☁️</div>
+                            <h4 class="font-semibold">Cloud</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">AWS, GCP</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-slate-800 dark:text-slate-200">Tools & Platforms</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="tech-card">
+                            <div class="tech-icon">🔧</div>
+                            <h4 class="font-semibold">Git</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">버전관리</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon">🐳</div>
+                            <h4 class="font-semibold">Docker</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">컨테이너</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon">📦</div>
+                            <h4 class="font-semibold">APIs</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">REST, GraphQL</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon">🧪</div>
+                            <h4 class="font-semibold">Testing</h4>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">QA, Automation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 px-4 fade-in-section">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="section-title">Featured Projects</h2>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="planning">Planning</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Dynamically generated project cards -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="projectsEmpty" class="hidden text-center py-12">
+                <p class="text-slate-500 dark:text-slate-400 text-lg">
+                    이 카테고리의 프로젝트가 없습니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-4 bg-slate-50 dark:bg-slate-900 fade-in-section">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="text-lg text-slate-600 dark:text-slate-400 mb-12 max-w-2xl mx-auto">
+                프로젝트 제안, 협업 기회, 또는 그냥 인사만 하고 싶으신가요?
+                <br />
+                언제든지 연락 주세요!
+            </p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="mailto:seoseong@example.com" class="contact-link">
+                    📧 Email
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    🐙 GitHub
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    💼 LinkedIn
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    𝕏 Twitter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-slate-500 dark:text-slate-400 border-t border-slate-200 dark:border-slate-800">
+        <p>&copy; 2024 서성혁. Built with vanilla JavaScript & Tailwind CSS.</p>
+    </footer>
+
+    <!-- JavaScript Modules (order matters for dependencies) -->
+    <script src="js/projects-data.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/scroll-animations.js"></script>
+    <script src="js/typing-effect.js"></script>
+    <script src="js/project-filter.js"></script>
+</body>
+</html>
